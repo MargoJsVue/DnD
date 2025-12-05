@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dungeons & Dragons - Войди в мир фэнтези</title>
+    
+    <link rel="stylesheet" href="DND/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=MedievalSharp&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+
+
+
+
+</head>
+<body>
+    <div class="overlay"></div>
+    
+
+    <header>
+        <div class="logo">
+            <i class="fas fa-dragon"></i>
+            <span>Dungeons & Dragons</span>
+        </div>
+        
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fas fa-bars"></i>
+        </button>
+        
+        <nav id="mainNav">
+            <ul>
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#about">О игре</a></li>
+                <li><a href="#classes">Классы</a></li>
+                <li><a href="#rules">Правила</a></li>
+                <li><a href="#creator">Создание персонажа</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Открой мир приключений</h1>
+        <p>Присоединяйся к эпическому путешествию в самой знаменитой настольной ролевой игре всех времен. Создай своего уникального героя, исследуй загадочные подземелья и стань частью легенды!</p>
+        <a href="#creator" class="cta-button">Создать персонажа</a>
+        <a href="#rules" class="cta-button">Узнать правила</a>
+    </section>
+    
+
+    <section id="about" class="about">
+        <h2 class="section-title">О Dungeons & Dragons</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Dungeons & Dragons (D&D) — настольная ролевая игра в жанре фэнтези, впервые выпущенная в 1974 году. Игроки создают персонажей и отправляются в приключения в мире, где магия реальна, а монстры скрываются в каждом темном уголке.</p>
+                <p>Ведущий игры (Мастер) описывает мир и ситуации, а игроки решают, как их персонажи будут действовать. Успех действий определяется броском игральных костей, что добавляет элемент случайности и азарта.</p>
+                <p>D&D — это не просто игра, это способ рассказать совместную историю, развить воображение и провести незабываемое время с друзьями.</p>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1586297135537-94bc9ba060aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="D&D игровая сессия">
+            </div>
+        </div>
+    </section>
+    
+
+    <section id="classes" class="classes">
+        <h2 class="section-title">Классы персонажей</h2>
+        <div class="classes-container">
+            <div class="class-card">
+                <div class="class-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="class-info">
+                    <h3>Воин</h3>
+                    <p>Мастер оружия и брони, воин сражается на передовой, защищая союзников и сокрушая врагов.</p>
+                </div>
+            </div>
+            
+            <div class="class-card">
+                <div class="class-icon">
+                    <i class="fas fa-hat-wizard"></i>
+                </div>
+                <div class="class-info">
+                    <h3>Волшебник</h3>
+                    <p>Изучает магию через книги и свитки, способен изменять реальность с помощью заклинаний.</p>
+                </div>
+            </div>
+            
+            <div class="class-card">
+                <div class="class-icon">
+                    <i class="fas fa-pray"></i>
+                </div>
+                <div class="class-info">
+                    <h3>Жрец</h3>
+                    <p>Последователь божества, черпающий силу из веры, способный исцелять и призывать божественную мощь.</p>
+                </div>
+            </div>
+            
+            <div class="class-card">
+                <div class="class-icon">
+                    <i class="fas fa-user-secret"></i>
+                </div>
+                <div class="class-info">
+                    <h3>Плут</h3>
+                    <p>Мастер скрытности и ловкости, специализируется на скрытных атаках, обмане и обходе ловушек.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <section id="rules" class="rules">
+        <h2 class="section-title">Основные правила</h2>
+        <div class="rules-content">
+            <div class="rules-list">
+                <div class="rule-item">
+                    <h3>Бросок инициативы</h3>
+                    <p>В начале боя каждый участник бросает к20, чтобы определить порядок ходов.</p>
+                </div>
+                
+                <div class="rule-item">
+                    <h3>Бросок атаки</h3>
+                    <p>При атаке бросается к20, к результату добавляется модификатор атаки. Если результат равен или превышает Класс Доспеха цели, атака успешна.</p>
+                </div>
+                
+                <div class="rule-item">
+                    <h3>Проверка навыков</h3>
+                    <p>Когда персонаж пытается выполнить сложное действие, Мастер может потребовать проверку навыка (бросок к20 + модификатор навыка).</p>
+                </div>
+                
+                <div class="rule-item">
+                    <h3>Спасброски</h3>
+                    <p>Когда персонажу угрожает опасность, он совершает спасбросок (бросок к20 + модификатор спасброска), чтобы избежать или уменьшить эффект.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <section id="creator" class="creator">
+        <h2 class="section-title">Создание персонажа</h2>
+        <div class="creator-container">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="charName">Имя персонажа</label>
+                    <input type="text" id="charName" class="form-control" placeholder="Введите имя">
+                </div>
+                
+                <div class="form-group">
+                    <label for="charRace">Раса</label>
+                    <select id="charRace" class="form-control">
+                        <option value="">Выберите расу</option>
+                        <option value="Человек">Человек</option>
+                        <option value="Эльф">Эльф</option>
+                        <option value="Дварф">Дварф</option>
+                        <option value="Халфлинг">Халфлинг</option>
+                        <option value="Гном">Гном</option>
+                        <option value="Полуорк">Полуорк</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="charClass">Класс</label>
+                    <select id="charClass" class="form-control">
+                        <option value="">Выберите класс</option>
+                        <option value="Воин">Воин</option>
+                        <option value="Волшебник">Волшебник</option>
+                        <option value="Жрец">Жрец</option>
+                        <option value="Плут">Плут</option>
+                        <option value="Паладин">Паладин</option>
+                        <option value="Варвар">Варвар</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="charAlignment">Мировоззрение</label>
+                    <select id="charAlignment" class="form-control">
+                        <option value="">Выберите мировоззрение</option>
+                        <option value="Законно-доброе">Законно-доброе</option>
+                        <option value="Нейтрально-доброе">Нейтрально-доброе</option>
+                        <option value="Хаотично-доброе">Хаотично-доброе</option>
+                        <option value="Законно-нейтральное">Законно-нейтральное</option>
+                        <option value="Истинно-нейтральное">Истинно-нейтральное</option>
+                        <option value="Хаотично-нейтральное">Хаотично-нейтральное</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="charBackground">Предыстория персонажа</label>
+                <textarea id="charBackground" class="form-control" rows="4" placeholder="Опишите прошлое вашего персонажа..."></textarea>
+            </div>
+            
+            <button id="generateCharacter" class="cta-button" style="width: 100%; margin-top: 1.5rem;">Создать персонажа</button>
+            
+            <div class="character-preview">
+                <h3 class="preview-title">Ваш персонаж</h3>
+                <div id="characterOutput">
+                    Заполните форму, чтобы создать своего персонажа...
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-dragon"></i> Dungeons & Dragons
+            </div>
+            <p>Присоединяйтесь к сообществу искателей приключений по всему миру!</p>
+            
+            <div class="social-links">
+                <a href="#"><i class="fab fa-discord"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-reddit"></i></a>
+            </div>
+            
+            <p class="copyright">&copy; 2023 Dungeons & Dragons. Все права защищены. Это фанатский проект, не связанный с Wizards of the Coast.</p>
+        </div>
+    </footer>
+    
+
+    <div class="dice-roller" id="diceRoller">
+        <div class="dice-header">
+            <h3>Бросок костей</h3>
+            <button class="close-dice" id="closeDice">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="dice-controls">
+            <button class="dice-btn" data-dice="4">к4</button>
+            <button class="dice-btn" data-dice="6">к6</button>
+            <button class="dice-btn" data-dice="8">к8</button>
+            <button class="dice-btn" data-dice="10">к10</button>
+            <button class="dice-btn" data-dice="12">к12</button>
+            <button class="dice-btn" data-dice="20">к20</button>
+        </div>
+        <div id="diceResult">Бросьте кость!</div>
+    </div>
+    
+    <script>
+        // Мобильное меню для персонажей
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mainNav = document.getElementById('mainNav');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mainNav.classList.toggle('active');
+            mobileMenuBtn.innerHTML = mainNav.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Плавная прокрутка
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                if (mainNav.classList.contains('active')) {
+                    mainNav.classList.remove('active');
+                    mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+                }
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#home') {
+                    window.scrollTo({
+                        top: 0,
+                        behavior: 'smooth'
+                    });
+                } else {
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+        
+        //  персонаж
+        document.getElementById('generateCharacter').addEventListener('click', function() {
+            const name = document.getElementById('charName').value || 'Неизвестный';
+            const race = document.getElementById('charRace').value || 'Не выбрана';
+            const charClass = document.getElementById('charClass').value || 'Не выбран';
+            const alignment = document.getElementById('charAlignment').value || 'Не выбрано';
+            const background = document.getElementById('charBackground').value || 'Не указана';
+            
+            // Генерация характеристик
+            const stats = [];
+            for (let i = 0; i < 6; i++) {
+                // Генерация характеристики: 4d6, отбрасываем минимальный результат
+                const rolls = [
+                    Math.floor(Math.random() * 6) + 1,
+                    Math.floor(Math.random() * 6) + 1,
+                    Math.floor(Math.random() * 6) + 1,
+                    Math.floor(Math.random() * 6) + 1
+                ];
+                
+                // Находим минимальный результат и удаляем его
+                const minRoll = Math.min(...rolls);
+                const minIndex = rolls.indexOf(minRoll);
+                rolls.splice(minIndex, 1);
+                
+                // Суммируем оставшиеся три результата
+                const stat = rolls.reduce((sum, roll) => sum + roll, 0);
+                stats.push(stat);
+            }
+            
+            const statNames = ['Сила', 'Ловкость', 'Телосложение', 'Интеллект', 'Мудрость', 'Харизма'];
+            let statsHTML = '';
+            statNames.forEach((name, index) => {
+                statsHTML += `<div><strong>${name}:</strong> ${stats[index]}</div>`;
+            });
+            
+            const characterHTML = `
+                <h4>${name}</h4>
+                <p><strong>Раса:</strong> ${race}</p>
+                <p><strong>Класс:</strong> ${charClass}</p>
+                <p><strong>Мировоззрение:</strong> ${alignment}</p>
+                <p><strong>Предыстория:</strong> ${background.substring(0, 100)}${background.length > 100 ? '...' : ''}</p>
+                <div style="margin-top: 15px;">
+                    <h5>Характеристики:</h5>
+                    ${statsHTML}
+                </div>
+            `;
+            
+            document.getElementById('characterOutput').innerHTML = characterHTML;
+            
+            // Прокрутка к результату
+            document.querySelector('#characterOutput').scrollIntoView({
+                behavior: 'smooth',
+                block: 'center'
+            });
+        });
+        
+        // Бросок костей
+        document.querySelectorAll('.dice-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const diceType = parseInt(this.getAttribute('data-dice'));
+                const result = Math.floor(Math.random() * diceType) + 1;
+                
+                // Анимация броска
+                const diceResult = document.getElementById('diceResult');
+                diceResult.textContent = 'Бросок...';
+                diceResult.style.opacity = '0.5';
+                
+                setTimeout(() => {
+                    diceResult.textContent = `к${diceType}: ${result}`;
+                    diceResult.style.opacity = '1';
+                    
+                    // Специальные сообщения для к20
+                    if (diceType === 20) {
+                        if (result === 20) {
+                            diceResult.innerHTML = `к20: <span style="color:#00ff00">${result} КРИТИЧЕСКИЙ УСПЕХ!</span>`;
+                        } else if (result === 1) {
+                            diceResult.innerHTML = `к20: <span style="color:#ff0000">${result} КРИТИЧЕСКИЙ ПРОВАЛ!</span>`;
+                        }
+                    }
+                }, 500);
+            });
+        });
+        
+        // Закрытие блока броска костей
+        document.getElementById('closeDice').addEventListener('click', function() {
+            document.getElementById('diceRoller').style.display = 'none';
+        });
+        
+        // Показать блок броска костей при клике на любой элемент с атрибутом data-dice
+        document.addEventListener('click', function(e) {
+            if (e.target.hasAttribute('data-dice')) {
+                document.getElementById('diceRoller').style.display = 'block';
+            }
+        });
+        
+        // Пример предзаполненного персонажа
+        window.addEventListener('load', function() {
+            document.getElementById('charName').value = 'Элран Мистраль';
+            document.getElementById('charRace').value = 'Эльф';
+            document.getElementById('charClass').value = 'Волшебник';
+            document.getElementById('charAlignment').value = 'Хаотично-доброе';
+            document.getElementById('charBackground').value = 'Элран вырос в лесном королевстве эльфов, где с детства изучал древние магические искусства. После нападения на его дом тёмных сил, он поклялся использовать свою магию для защиты невинных и восстановления баланса в мире.';
+        });
+    </script>
+</body>
+</html>
